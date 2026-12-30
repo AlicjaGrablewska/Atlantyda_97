@@ -1,0 +1,19 @@
+"1997 - The Game" / "Miesiąc w dolnośląskiej Antlantydzie"
+
+Gra inspirowana grami planszowowymi "Zakazana Wyspa" oraz "Poszukiwacze Skarbów". Gra na 1-4 graczy. 
+
+Gracze wcielają się w ludzi, którzy utknęli w długotrwałej powodzi na Kozanowie. Mogą próbować się wydostać lub żyć pełnią życia i luksusem nadodrzańskiej oazy. Wygrywa ten z graczy, który jako pierwszy pierwszy wydostanie się z terenów zalewowych za pomocą helikoptera lub dorobi się 250 000 zł. 
+Gra toczy się przez 31 dni (przez cały lipiec). Na start gracz wybiera klasę postaci:
+- sportowiec: co drugie nurkowanie wydobywa dodatkowy skarb
+- handlowiec: może handlować skarbami z innymi graczami (to on proponuje ceny zakupu i sprzedaży, inni gracze mogą je odrzucić). Ma wyższe ceny sprzedaży skarbów u sąsiada
+- szabrownik: raz dziennie może spróbować okraść wybranego gracza (ma losową, nieznaną mu i każdego dnia inną szansę (między 0.1 a 0.7) na powodzenie i kradzież pieniędzy (np. między 1000-10000) lub części do helikoptera)
+- student: codziennie rano wybierasz u kogo wykonujesz danego dnia staż: zyskujesz osłabioną umiejętność wybranej klasy (tzn. niższa szansa powodzenia jako szabrownik, bonusowy skarb wydobywasz co czwarte nurkowanie jako sportowiec a jako kupiec to twój partner handlowy proponuje cenę gdy zaczynasz negocjacje) 
+
+
+Gracz w swojej turze każdego dnia ma 2 (lub 3-do ustalenia) akcje i w ramach każdej z nich może: 
+- nurkować po mieście w poszukiwaniu skarbów oraz części do helikoptera. Szansa powodzenia nurkowania spada minimalnie z każdym dniem. Jeśli nurkowanie się powiedzie program losuje typ wyłowionego skarbu (skarby do napisania)
+Skarby mają różne wartości i można je sprzedać za dnia w bloku sąsiadowi. Każdy skar b ma różną szansę na bycie odnalezionym (części helikoptera również)
+- udać się do sąsiada w celu sprzedaży skarbów (odbywa się w systemie negocjacji: sąsiad ma stałe ceny minimalne, gracz może zaproponować więcej i otrzymać zgodę lub odmowę w zależności od różnicy między ceną oryginalną. Po odmowie można podejść jeszcze raz do sprzedaży danego przedmiotu ale z niższą ceną proponowaną przez sąsiada) i/lub kupna wspomagaczy rozgrywki (piwo (1000zł) - odebranie 1 akcji wybranemu graczowi następnego dnia, papierosy (1000zł) - odebranie po 1 akcji dwóm losowym graczom (można zostać samemu poszkodowanym), energetyk (1000zł) - do użycia przed nurkowaniem: daje szansę 50% na dodatkowe szukanie skarbu
+- urządzić grill na dachu: możliwe tylko po południu, wywołuje zdarzenie losowe spośród dostępnych, można zostać upitym, wygrać w karty części helikoptera lub pieniądze a nawet poznać sąsiadkę znachorkę, która przepowie graczowi przyszłość
+- ??? 
+- zbudować helikopter i wylecieć z Kozanowa (jeśli gracz już posiada odpowiednią liczbę części może on zbudować helikopter - wymaga całego paska akcji posiadanego danego dnia (zmniejszony pasek efektami specjalnymi wciąż się liczy)).
